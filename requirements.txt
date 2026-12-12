@@ -7,3 +7,6 @@ openpyxl
 scipy
 torch
 scikit-learn
+tensorflow
+joblib
+jupyter
